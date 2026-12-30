@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>眼睛放映</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; color: #edf2f7; }
+    body {
+      display: grid; place-items: center;
+      font: 500 16px "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { display: grid; gap: 18px; width: min(320px, 80vw); }
+    h1 { margin: 0 0 6px; font-size: 28px; font-weight: 500; letter-spacing: .08em; }
+    a {
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding: 18px 20px; border: 1px solid #565c62; color: inherit; text-decoration: none;
+      transition: border-color .15s, background .15s;
+    }
+    a:hover { border-color: #b6c1cc; background: #090b0c; }
+    a small { color: #a1a9b2; font-size: 12px; letter-spacing: .06em; }
+    a:focus-visible { outline: 2px solid #55c5ff; outline-offset: -2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>眼睛放映</h1>
+    <a href="eye.html">放映<small>EYE</small></a>
+    <a href="control.html">控制<small>CONTROL</small></a>
+  </main>
+</body>
+</html>
